@@ -1,0 +1,5 @@
+grading_autosave/
+__pycache__/
+*.pyc
+.DS_Store
+.env
